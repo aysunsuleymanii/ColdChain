@@ -41,3 +41,4 @@ Sensor events retry on network failure. Processing a temperature spike message t
 | NotificationService | Stakeholder alerts, email/SMS integration |
  
 ---
+
