@@ -2,7 +2,8 @@
 
 This project holds the core models of `ComplianceService`. It has no dependencies on any other project in the solution: Repository, Service and Web all depend on Domain, never the other way round.
 
-![ComplianceService ER diagram](er-diagram.drawio.svg)
+<img width="992" height="732" alt="ColdChain-ER-Diagram" src="https://github.com/user-attachments/assets/2fbcf2f3-b0c6-409f-a071-172d556de769" />
+
 
 ## Overview
 
