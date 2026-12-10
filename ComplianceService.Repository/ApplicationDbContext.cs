@@ -1,12 +1,13 @@
 using ComplianceService.Domain.Identity;
 using ComplianceService.Domain.Models;
+using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore;
 
 namespace ComplianceService.Repository;
 
-public class ApplicationDbContext : IdentityDbContext<ColdChainApplicationUser>
-{
+public class ApplicationDbContext 
+    : IdentityDbContext<ColdChainApplicationUser, IdentityRole<Guid>, Guid>{
     public ApplicationDbContext(DbContextOptions<ApplicationDbContext> options)
         : base(options)
     {

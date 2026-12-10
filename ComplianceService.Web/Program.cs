@@ -1,6 +1,7 @@
 using ComplianceService.Domain.Identity;
 using ComplianceService.Repository;
 using Microsoft.AspNetCore.Identity;
+using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
 
