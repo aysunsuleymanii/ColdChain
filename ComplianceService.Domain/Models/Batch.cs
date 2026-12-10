@@ -1,8 +1,8 @@
 namespace ComplianceService.Domain.Models;
 
-public class Batch
+public class Batch : BaseEntity
 {
-    public Guid Id { get; set; }
+    
     public Guid ShipmentId { get; set; }
     public double MinTemperature { get; set; }
     public double MaxTemperature { get; set; }

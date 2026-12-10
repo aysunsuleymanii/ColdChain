@@ -1,8 +1,7 @@
 namespace ComplianceService.Domain.Models;
 
-public class Item
+public class Item : BaseEntity
 {
-    public Guid Id { get; set; }
     public Guid BatchId { get; set; }
     public required string Name { get; set; }
 }

@@ -1,8 +1,7 @@
 namespace ComplianceService.Domain.Models;
 
-public class SensorReading
+public class SensorReading : BaseEntity
 {
-    public Guid Id { get; set; }
     public Guid ShipmentId { get; set; }
     public required string SensorId { get; set; }
     public DateTime Timestamp { get; set; }
