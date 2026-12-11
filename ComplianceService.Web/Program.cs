@@ -1,5 +1,6 @@
 using ComplianceService.Domain.Identity;
 using ComplianceService.Repository;
+using ComplianceService.Web.ExceptionHandling;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 
@@ -20,8 +21,13 @@ builder.Services.AddIdentityCore<ColdChainApplicationUser>()
 
 builder.Services.AddScoped(typeof(IRepository<>), typeof(Repository<>));
 
+builder.Services.AddExceptionHandler<GlobalExceptionHandler>();
+builder.Services.AddProblemDetails();
 
 var app = builder.Build();
+
+app.UseExceptionHandler();
+
 
 // Configure the HTTP request pipeline.
 if (app.Environment.IsDevelopment())
